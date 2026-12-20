@@ -1,0 +1,36 @@
+# User-specific IDE files
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Build outputs
+bin/
+obj/
+debug/
+release/
+x64/
+x86/
+
+# Caching & temp files
+*.cache
+*.tmp
+*.log
+*.pdb
+*.ilk
+*.idb
+*.ncb
+*.sdf
+*.ipch
+
+# NuGet packages
+packages/
+*.nupkg
+nuget.config
+
+# OS junk
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+*.lnk
