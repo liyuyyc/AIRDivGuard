@@ -2,7 +2,7 @@
 
 [![GitHub Actions](https://github.com/<OWNER>/AIRDivGuard/actions/workflows/build.yml/badge.svg)](https://github.com/<OWNER>/AIRDivGuard/actions/workflows/build.yml) [![License](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
-AIRDivGuard is a portable, process-level debugger for Windows that fixes fixed-position crashes in *HenryStickmin* (Henry Stickmin Collection) caused by an integer overflow inside Adobe_AIR.dll. It uses Vector Exception Handling (VEH) to intercept the overflow at runtime and corrects the implicit dividend EDX:EAX so the game continues without modifying any game binary.
+AIRDivGuard is a portable, process-level debugger for Windows that fixes fixed-position crashes in *The Henry Stickmin Collection* caused by an integer overflow inside Adobe_AIR.dll. It uses Vector Exception Handling (VEH) to intercept the overflow at runtime and corrects the implicit dividend EDX:EAX so the game continues without modifying any game binary.
 
 ## Features
 
@@ -14,7 +14,7 @@ AIRDivGuard is a portable, process-level debugger for Windows that fixes fixed-p
 
 ## Chinese Localization Pack (Optional)
 
-This section documents a **community-made Simplified Chinese localization (fan translation) of the game** *HenryStickmin Collection*. It is not part of this project: AIRDivGuard only fixes the crash and does not provide, take part in, or maintain any localization content.
+This section documents a **community-made Simplified Chinese localization (fan translation) of the game** *The Henry Stickmin Collection*. It is not part of this project: AIRDivGuard only fixes the crash and does not provide, take part in, or maintain any localization content.
 
 - Name: 地狱烤炉汉化 (Hell's Oven fan translation)
 - Download: https://pan.quark.cn/s/1b52414f04c9?pwd=iYS9

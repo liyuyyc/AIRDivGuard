@@ -2,7 +2,7 @@
 
 [![GitHub Actions](https://github.com/<OWNER>/AIRDivGuard/actions/workflows/build.yml/badge.svg)](https://github.com/<OWNER>/AIRDivGuard/actions/workflows/build.yml) [![License](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
-AIRDivGuard 是一款面向 Windows 平台的便携进程级调试器，用于修复《火柴人亨利合集》（The HenryStickmin Collection）因 `Adobe_AIR.dll` 内部整数溢出而引发的固定位置崩溃；它通过向量异常处理（VEH）在运行时拦截溢出并修正隐式被除数 EDX:EAX，且不修改任何游戏二进制文件即可让游戏继续正常运行。
+AIRDivGuard 是一款面向 Windows 平台的便携进程级调试器，用于修复《火柴人亨利合集》（The Henry Stickmin Collection）因 `Adobe_AIR.dll` 内部整数溢出而引发的固定位置崩溃；它通过向量异常处理（VEH）在运行时拦截溢出并修正隐式被除数 EDX:EAX，且不修改任何游戏二进制文件即可让游戏继续正常运行。
 
 ## 游戏汉化包（可选）
 
