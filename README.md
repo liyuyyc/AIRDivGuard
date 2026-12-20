@@ -1,14 +1,3 @@
----
-AIGC:
-    Label: "1"
-    ContentProducer: 001191440300708461136T1XGW3
-    ProduceID: fd71b50614e88cee2d6c8fbda0691c54_14abc280fc5911f19b6352540072b1e8
-    ReservedCode1: NrCArg1svN2/xQ8gevizWiirUWhBxGBw5tpNtZrvc6a26iHq7wfAIEtFKyr6DEb9TC/bvHNuVfQLa+QZQ/cufd1vTtos0R19Tla5WOUhJsbfjS59+QVBsHChbm851QeIRgq4UQ+Li47xgJ+t4BCoUJg5xBcty4ckvuXFnQwy+fD1YV/naLMgS/eXPbI=
-    ContentPropagator: 001191440300708461136T1XGW3
-    PropagateID: fd71b50614e88cee2d6c8fbda0691c54_14abc280fc5911f19b6352540072b1e8
-    ReservedCode2: NrCArg1svN2/xQ8gevizWiirUWhBxGBw5tpNtZrvc6a26iHq7wfAIEtFKyr6DEb9TC/bvHNuVfQLa+QZQ/cufd1vTtos0R19Tla5WOUhJsbfjS59+QVBsHChbm851QeIRgq4UQ+Li47xgJ+t4BCoUJg5xBcty4ckvuXFnQwy+fD1YV/naLMgS/eXPbI=
----
-
 # AIRDivGuard
 
 [![GitHub Actions](https://github.com/<OWNER>/AIRDivGuard/actions/workflows/build.yml/badge.svg)](https://github.com/<OWNER>/AIRDivGuard/actions/workflows/build.yml) [![License](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
@@ -23,13 +12,24 @@ AIRDivGuard is a portable, process-level debugger for Windows that fixes fixed-p
 - **No kernel or driver requirements** — runs entirely in user mode via VEH.
 - **Open-source** — fully transparent source code under MIT.
 
+## Chinese Localization Pack (Optional)
+
+This section documents a **community-made Simplified Chinese localization (fan translation) of the game** *HenryStickmin Collection*. It is not part of this project: AIRDivGuard only fixes the crash and does not provide, take part in, or maintain any localization content.
+
+- Name: 地狱烤炉汉化 (Hell's Oven fan translation)
+- Download: https://pan.quark.cn/s/1b52414f04c9?pwd=iYS9
+- Password: iYS9
+- Usage: extract the archive into the game installation directory and follow the instructions bundled with the pack.
+
+The localization is produced by a third party; its copyright and maintenance belong to the original author. This project makes no guarantee regarding its availability or safety.
+
 ## Quick Start
 
 1. Download or clone this repository.
 2. Copy `AIRDivGuard.exe` into your game directory (e.g., `<game root>`).
 3. Choose a start method:
-   - **IFEO**: run `AIRDivGuard.cmd` → select **Option 1** ("建立关联启动") from its menu to register the debugger automatically.
-   - **Steam Launch Option**: add `"C:\path\to\AIRDivGuard.exe" %command%` to the game's launch options.
+   - **IFEO**: place `AIRDivGuard.exe` and `AIRDivGuard.cmd` in the same directory (recommended: game root), then double-click `AIRDivGuard.cmd` → select **Option 1** ("建立关联启动"); this script is optional — skip it if you use Steam launch options instead.
+   - **Steam Launch Option**: `AIRDivGuard.exe` **must reside in the game root directory** (alongside `HenryStickmin.exe`); otherwise the path check fails and the game is launched as a passthrough without the fix. Then add `"<game root>\AIRDivGuard.exe" %command%` to the game's launch options.
    - **Manual**: place `AIRDivGuard.exe` next to the game executable and double-click it.
 4. Verify that the previously reproducible crash location now proceeds normally.
 
@@ -47,9 +47,9 @@ This design keeps the game binary untouched while neutralizing the specific defe
 
 | Mode | How |
 |------|-----|
-| IFEO | Run `regedit` → `HKLM\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Image File Execution Options\<game_exe>` → set `Debugger` = full path of `AIRDivGuard.exe`. |
-| Steam | Right-click the game in Library → Properties → General → Launch Options: `-debugger "C:\path\to\AIRDivGuard.exe"`. |
-| Manual | Start the game, then execute `AIRDivGuard.exe --attach <pid>` from an elevated command prompt. |
+| IFEO | Run `AIRDivGuard.cmd` → select **Option 1** ("建立关联启动") from its menu to register the debugger automatically (requires admin). |
+| Steam | `AIRDivGuard.exe` must sit in the game root next to `HenryStickmin.exe`, then right-click the game in Library → Properties → General → Launch Options: `"<game root>\AIRDivGuard.exe" %command%`. |
+| Manual | Place `AIRDivGuard.exe` next to the game executable and double-click it. |
 
 ## License
 
